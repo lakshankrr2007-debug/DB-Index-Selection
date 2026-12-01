@@ -1,0 +1,28 @@
+TPC-H: PURE GA vs BAYESIAN + GA — 10 SEEDS EACH
+
+1. Extract the ZIP and open a terminal in the bayesian_ga folder.
+2. Install:
+   python -m pip install -r requirements.txt
+3. Set your PostgreSQL credentials (Windows CMD; change values):
+   set PGDATABASE=tpch
+   set PGUSER=postgres
+   set PGHOST=localhost
+   set PGPORT=5432
+   set PGPASSWORD=YOUR_PASSWORD
+4. Check all 22 prepared queries on YOUR database:
+   python bayesian_ga_benchmark.py --queries queries_ready --screening-csv gadis_rewards.csv --top-k 16 --dry-run
+5. Run 20 experiments (10 seeds for each method):
+   python bayesian_ga_benchmark.py --queries queries_ready --screening-csv gadis_rewards.csv --top-k 16 --seeds 1 2 --budget 120 --initial-samples 24 --population 40 --generations 30 --output-dir results_tpch_10seeds
+6. Open results_tpch_10seeds/summary.csv, statistics.json and comparison.png.
+
+To also measure real SQL execution times, append:
+   --analyze-final --analyze-repeats 3
+
+The attached raw query templates had placeholders; queries_ready uses documented
+fixed values. See queries_ready/query_parameters.json. Use your old executable
+E:\GA\queries_exec instead if reproducing the prior workload is required.
+Both methods must always use the SAME query directory and candidate mapping.
+
+The actual TPC-H data stay in PostgreSQL. No result is hard-coded to favor either
+method. --demo is ONLY a synthetic software check, not your TPC-H experiment.
+See README.md for method, budget accounting, Q11 parameter, and setup details.

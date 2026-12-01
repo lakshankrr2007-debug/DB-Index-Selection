@@ -1,0 +1,174 @@
+{
+  "candidates": [
+    "lineitem(l_shipdate)",
+    "lineitem(l_commitdate)",
+    "lineitem(l_receiptdate)",
+    "lineitem(l_orderkey)",
+    "lineitem(l_partkey)",
+    "lineitem(l_suppkey)",
+    "lineitem(l_discount)",
+    "lineitem(l_extendedprice)",
+    "lineitem(l_shipdate, l_discount, l_extendedprice)",
+    "lineitem(l_orderkey, l_extendedprice, l_discount)",
+    "lineitem(l_partkey, l_suppkey)",
+    "orders(o_orderdate)",
+    "orders(o_custkey)",
+    "orders(o_orderpriority)",
+    "orders(o_orderstatus)",
+    "orders(o_custkey, o_orderdate)",
+    "customer(c_custkey)",
+    "customer(c_mktsegment)",
+    "customer(c_nationkey)",
+    "customer(c_mktsegment, c_custkey)",
+    "part(p_partkey)",
+    "part(p_brand)",
+    "part(p_type)",
+    "part(p_size)",
+    "partsupp(ps_partkey)",
+    "partsupp(ps_suppkey)",
+    "partsupp(ps_supplycost)",
+    "partsupp(ps_partkey, ps_suppkey)",
+    "supplier(s_suppkey)",
+    "supplier(s_nationkey)",
+    "nation(n_nationkey)",
+    "nation(n_regionkey)",
+    "region(r_regionkey)"
+  ],
+  "query_count": 22,
+  "metadata": {
+    "postgres_version": "PostgreSQL 16.15 (Ubuntu 16.15-1.pgdg24.04+2) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit",
+    "planner_settings": {
+      "effective_cache_size": {
+        "value": "524288",
+        "unit": "8kB"
+      },
+      "jit": {
+        "value": "on",
+        "unit": null
+      },
+      "max_parallel_workers_per_gather": {
+        "value": "2",
+        "unit": null
+      },
+      "random_page_cost": {
+        "value": "4",
+        "unit": null
+      },
+      "seq_page_cost": {
+        "value": "1",
+        "unit": null
+      },
+      "shared_buffers": {
+        "value": "16384",
+        "unit": "8kB"
+      },
+      "work_mem": {
+        "value": "4096",
+        "unit": "kB"
+      }
+    },
+    "table_statistics": [
+      {
+        "table": "customer",
+        "estimated_rows": 150000,
+        "last_analyze": "2026-10-08 20:48:56.488492+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "lineitem",
+        "estimated_rows": 6001756,
+        "last_analyze": "2026-10-08 20:48:56.960034+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "nation",
+        "estimated_rows": 25,
+        "last_analyze": "2026-10-08 20:48:56.960848+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "orders",
+        "estimated_rows": 1500000,
+        "last_analyze": "2026-10-08 20:48:57.488933+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "part",
+        "estimated_rows": 200000,
+        "last_analyze": "2026-10-08 20:48:57.918752+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "partsupp",
+        "estimated_rows": 800000,
+        "last_analyze": "2026-10-08 20:48:58.201206+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "region",
+        "estimated_rows": 5,
+        "last_analyze": "2026-10-08 20:48:58.201461+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "supplier",
+        "estimated_rows": 10000,
+        "last_analyze": "2026-10-08 20:48:58.329495+00:00",
+        "last_autoanalyze": "None"
+      }
+    ],
+    "existing_indexes_preserved": [
+      {
+        "table": "customer",
+        "index_name": "customer_pkey",
+        "definition": "CREATE UNIQUE INDEX customer_pkey ON public.customer USING btree (c_custkey)"
+      },
+      {
+        "table": "lineitem",
+        "index_name": "idx_lineitem_composite",
+        "definition": "CREATE INDEX idx_lineitem_composite ON public.lineitem USING btree (l_shipdate, l_discount, l_extendedprice)"
+      },
+      {
+        "table": "lineitem",
+        "index_name": "lineitem_pkey",
+        "definition": "CREATE UNIQUE INDEX lineitem_pkey ON public.lineitem USING btree (l_orderkey, l_linenumber)"
+      },
+      {
+        "table": "nation",
+        "index_name": "nation_pkey",
+        "definition": "CREATE UNIQUE INDEX nation_pkey ON public.nation USING btree (n_nationkey)"
+      },
+      {
+        "table": "orders",
+        "index_name": "orders_pkey",
+        "definition": "CREATE UNIQUE INDEX orders_pkey ON public.orders USING btree (o_orderkey)"
+      },
+      {
+        "table": "part",
+        "index_name": "part_pkey",
+        "definition": "CREATE UNIQUE INDEX part_pkey ON public.part USING btree (p_partkey)"
+      },
+      {
+        "table": "partsupp",
+        "index_name": "partsupp_pkey",
+        "definition": "CREATE UNIQUE INDEX partsupp_pkey ON public.partsupp USING btree (ps_partkey, ps_suppkey)"
+      },
+      {
+        "table": "partsupp",
+        "index_name": "partsupp_ps_suppkey_idx",
+        "definition": "CREATE INDEX partsupp_ps_suppkey_idx ON public.partsupp USING btree (ps_suppkey)"
+      },
+      {
+        "table": "region",
+        "index_name": "region_pkey",
+        "definition": "CREATE UNIQUE INDEX region_pkey ON public.region USING btree (r_regionkey)"
+      },
+      {
+        "table": "supplier",
+        "index_name": "supplier_pkey",
+        "definition": "CREATE UNIQUE INDEX supplier_pkey ON public.supplier USING btree (s_suppkey)"
+      }
+    ]
+  }
+}
+Dry run passed: 22 queries planned; no indexes created

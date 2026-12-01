@@ -1,0 +1,2606 @@
+{
+  "method": "bayesian_ga",
+  "seed": 6,
+  "synthetic": false,
+  "candidate_labels": [
+    "lineitem(l_shipdate)",
+    "lineitem(l_commitdate)",
+    "lineitem(l_receiptdate)",
+    "lineitem(l_orderkey)",
+    "lineitem(l_partkey)",
+    "lineitem(l_suppkey)",
+    "lineitem(l_discount)",
+    "lineitem(l_extendedprice)",
+    "lineitem(l_shipdate, l_discount, l_extendedprice)",
+    "lineitem(l_orderkey, l_extendedprice, l_discount)",
+    "lineitem(l_partkey, l_suppkey)",
+    "orders(o_orderdate)",
+    "orders(o_custkey)",
+    "orders(o_orderpriority)",
+    "orders(o_orderstatus)",
+    "orders(o_custkey, o_orderdate)",
+    "customer(c_custkey)",
+    "customer(c_mktsegment)",
+    "customer(c_nationkey)",
+    "customer(c_mktsegment, c_custkey)",
+    "part(p_partkey)",
+    "part(p_brand)",
+    "part(p_type)",
+    "part(p_size)",
+    "partsupp(ps_partkey)",
+    "partsupp(ps_suppkey)",
+    "partsupp(ps_supplycost)",
+    "partsupp(ps_partkey, ps_suppkey)",
+    "supplier(s_suppkey)",
+    "supplier(s_nationkey)",
+    "nation(n_nationkey)",
+    "nation(n_regionkey)",
+    "region(r_regionkey)"
+  ],
+  "workload_signature": "5c3f71a775205a980365e110a402b04949d04e3fe65569c5cecf10abd67cc8c0",
+  "query_names": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22"
+  ],
+  "history": [
+    {
+      "configuration_evaluations": 2,
+      "optimizer_calls": 44,
+      "best_measured_fitness": 0.07144821576228579,
+      "elapsed_seconds": 54.369468032999976,
+      "phase": "baselines"
+    },
+    {
+      "configuration_evaluations": 3,
+      "optimizer_calls": 66,
+      "best_measured_fitness": 0.041789230406087244,
+      "elapsed_seconds": 89.69011808599953,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 4,
+      "optimizer_calls": 88,
+      "best_measured_fitness": 0.025670114556358706,
+      "elapsed_seconds": 110.24447870800032,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 5,
+      "optimizer_calls": 110,
+      "best_measured_fitness": 0.025670114556358706,
+      "elapsed_seconds": 148.5749039530001,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 6,
+      "optimizer_calls": 132,
+      "best_measured_fitness": 0.025670114556358706,
+      "elapsed_seconds": 198.35079150099955,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 7,
+      "optimizer_calls": 154,
+      "best_measured_fitness": 0.025670114556358706,
+      "elapsed_seconds": 223.51358081299986,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 8,
+      "optimizer_calls": 176,
+      "best_measured_fitness": 0.025670114556358706,
+      "elapsed_seconds": 257.5637498349997,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 9,
+      "optimizer_calls": 198,
+      "best_measured_fitness": 0.025670114556358706,
+      "elapsed_seconds": 273.9919172809996,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 10,
+      "optimizer_calls": 220,
+      "best_measured_fitness": 0.019769188129133055,
+      "elapsed_seconds": 283.32689669499996,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 11,
+      "optimizer_calls": 242,
+      "best_measured_fitness": 0.019769188129133055,
+      "elapsed_seconds": 310.54723545399975,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 12,
+      "optimizer_calls": 264,
+      "best_measured_fitness": 0.019769188129133055,
+      "elapsed_seconds": 346.9982526599997,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 13,
+      "optimizer_calls": 286,
+      "best_measured_fitness": 0.019769188129133055,
+      "elapsed_seconds": 374.5233450300002,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 14,
+      "optimizer_calls": 308,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 384.0334985170002,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 15,
+      "optimizer_calls": 330,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 419.1336095360002,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 16,
+      "optimizer_calls": 352,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 443.0338092109996,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 17,
+      "optimizer_calls": 374,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 486.11968365400026,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 18,
+      "optimizer_calls": 396,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 522.9525927550003,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 19,
+      "optimizer_calls": 418,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 552.9110038219997,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 20,
+      "optimizer_calls": 440,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 584.6284812169997,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 21,
+      "optimizer_calls": 462,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 623.7438377119997,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 22,
+      "optimizer_calls": 484,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 656.6989940630001,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 23,
+      "optimizer_calls": 506,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 675.063013555,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 24,
+      "optimizer_calls": 528,
+      "best_measured_fitness": 0.01876135516400009,
+      "elapsed_seconds": 709.7107186459998,
+      "phase": "warmup"
+    },
+    {
+      "configuration_evaluations": 25,
+      "optimizer_calls": 550,
+      "best_measured_fitness": 0.006480980466816951,
+      "elapsed_seconds": 712.8775132689998,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 26,
+      "optimizer_calls": 572,
+      "best_measured_fitness": 0.006480980466816951,
+      "elapsed_seconds": 719.1437984100003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 27,
+      "optimizer_calls": 594,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 722.5582223470001,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 28,
+      "optimizer_calls": 616,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 729.7127530500002,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 29,
+      "optimizer_calls": 638,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 731.3584474919999,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 30,
+      "optimizer_calls": 660,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 740.6274030579998,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 31,
+      "optimizer_calls": 682,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 747.9992532910001,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 32,
+      "optimizer_calls": 704,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 754.6744783619997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 33,
+      "optimizer_calls": 726,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 757.8624885789995,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 34,
+      "optimizer_calls": 748,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 759.7089336210001,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 35,
+      "optimizer_calls": 770,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 766.2819736410001,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 36,
+      "optimizer_calls": 792,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 775.6695995540003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 37,
+      "optimizer_calls": 814,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 781.8218125800004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 38,
+      "optimizer_calls": 836,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 784.8516154219997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 39,
+      "optimizer_calls": 858,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 787.8508694619995,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 40,
+      "optimizer_calls": 880,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 792.23282285,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 41,
+      "optimizer_calls": 902,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 799.0948429250002,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 42,
+      "optimizer_calls": 924,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 806.181694805,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 43,
+      "optimizer_calls": 946,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 813.3982073369998,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 44,
+      "optimizer_calls": 968,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 817.7822956279997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 45,
+      "optimizer_calls": 990,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 821.6747560209997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 46,
+      "optimizer_calls": 1012,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 832.5053129819999,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 47,
+      "optimizer_calls": 1034,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 836.9304732869996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 48,
+      "optimizer_calls": 1056,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 841.4901221689997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 49,
+      "optimizer_calls": 1078,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 847.2392139860003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 50,
+      "optimizer_calls": 1100,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 855.8794738999995,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 51,
+      "optimizer_calls": 1122,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 859.5985873019999,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 52,
+      "optimizer_calls": 1144,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 864.1104154900004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 53,
+      "optimizer_calls": 1166,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 870.5961712810004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 54,
+      "optimizer_calls": 1188,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 875.1285986330004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 55,
+      "optimizer_calls": 1210,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 880.0650913070003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 56,
+      "optimizer_calls": 1232,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 884.2241972419997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 57,
+      "optimizer_calls": 1254,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 891.1427657610002,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 58,
+      "optimizer_calls": 1276,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 896.1560010809999,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 59,
+      "optimizer_calls": 1298,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 909.1572617189995,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 60,
+      "optimizer_calls": 1320,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 916.2674255769998,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 61,
+      "optimizer_calls": 1342,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 921.6109428070004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 62,
+      "optimizer_calls": 1364,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 926.3202046400002,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 63,
+      "optimizer_calls": 1386,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 930.9494757479997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 64,
+      "optimizer_calls": 1408,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 937.6516946860002,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 65,
+      "optimizer_calls": 1430,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 941.1947530770003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 66,
+      "optimizer_calls": 1452,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 945.2096879680003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 67,
+      "optimizer_calls": 1474,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 952.0422204670003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 68,
+      "optimizer_calls": 1496,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 958.6900514970002,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 69,
+      "optimizer_calls": 1518,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 962.641472839,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 70,
+      "optimizer_calls": 1540,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 969.8548282949996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 71,
+      "optimizer_calls": 1562,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 976.8922604509999,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 72,
+      "optimizer_calls": 1584,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 980.8102534959999,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 73,
+      "optimizer_calls": 1606,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 985.1490981739998,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 74,
+      "optimizer_calls": 1628,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 992.0635639419997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 75,
+      "optimizer_calls": 1650,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 997.0225988749999,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 76,
+      "optimizer_calls": 1672,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1001.3804729840003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 77,
+      "optimizer_calls": 1694,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1006.8554703139998,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 78,
+      "optimizer_calls": 1716,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1011.7653688070004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 79,
+      "optimizer_calls": 1738,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1015.4052347650004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 80,
+      "optimizer_calls": 1760,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1023.2884864839998,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 81,
+      "optimizer_calls": 1782,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1027.2829288310004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 82,
+      "optimizer_calls": 1804,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1031.4848915519997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 83,
+      "optimizer_calls": 1826,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1035.1286856200004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 84,
+      "optimizer_calls": 1848,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1047.4357186649995,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 85,
+      "optimizer_calls": 1870,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1051.5881045830001,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 86,
+      "optimizer_calls": 1892,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1057.7750507310002,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 87,
+      "optimizer_calls": 1914,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1064.5782344999998,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 88,
+      "optimizer_calls": 1936,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1071.9781550589996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 89,
+      "optimizer_calls": 1958,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1076.4303158229995,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 90,
+      "optimizer_calls": 1980,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1083.3322497010004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 91,
+      "optimizer_calls": 2002,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1091.2194831300003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 92,
+      "optimizer_calls": 2024,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1096.097989281,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 93,
+      "optimizer_calls": 2046,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1102.826811938,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 94,
+      "optimizer_calls": 2068,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1106.7347623019996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 95,
+      "optimizer_calls": 2090,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1111.3025083700004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 96,
+      "optimizer_calls": 2112,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1117.8365535060002,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 97,
+      "optimizer_calls": 2134,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1121.0929734210004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 98,
+      "optimizer_calls": 2156,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1127.7791985269996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 99,
+      "optimizer_calls": 2178,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1132.2649179640002,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 100,
+      "optimizer_calls": 2200,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1136.3283781,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 101,
+      "optimizer_calls": 2222,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1143.120116004,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 102,
+      "optimizer_calls": 2244,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1149.9364660399997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 103,
+      "optimizer_calls": 2266,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1153.6408135459997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 104,
+      "optimizer_calls": 2288,
+      "best_measured_fitness": 0.004677509331044945,
+      "elapsed_seconds": 1157.0234841989995,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 105,
+      "optimizer_calls": 2310,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1160.2749846899997,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 106,
+      "optimizer_calls": 2332,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1164.302955694,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 107,
+      "optimizer_calls": 2354,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1170.5643215669998,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 108,
+      "optimizer_calls": 2376,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1177.1458502409996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 109,
+      "optimizer_calls": 2398,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1183.7546351009996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 110,
+      "optimizer_calls": 2420,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1190.9060010020003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 111,
+      "optimizer_calls": 2442,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1198.9521418470003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 112,
+      "optimizer_calls": 2464,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1205.5338058360003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 113,
+      "optimizer_calls": 2486,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1211.8934082469996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 114,
+      "optimizer_calls": 2508,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1215.5151578369996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 115,
+      "optimizer_calls": 2530,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1219.3998262120003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 116,
+      "optimizer_calls": 2552,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1223.132217153,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 117,
+      "optimizer_calls": 2574,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1229.902688825,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 118,
+      "optimizer_calls": 2596,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1233.2783120960003,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 119,
+      "optimizer_calls": 2618,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1239.9776658479996,
+      "phase": "bayesian_search"
+    },
+    {
+      "configuration_evaluations": 120,
+      "optimizer_calls": 2640,
+      "best_measured_fitness": 0.004599385785929444,
+      "elapsed_seconds": 1246.733018256,
+      "phase": "bayesian_search"
+    }
+  ],
+  "observations": {
+    "000000000000000000000000000000000": {
+      "explain_cost": 1887552394.6,
+      "index_size_mb": 0.0,
+      "index_count": 0,
+      "index_build_seconds": 0.0008109019991024979,
+      "fitness": 1.0
+    },
+    "111111111111111111111111111111111": {
+      "explain_cost": 2733583.13,
+      "index_size_mb": 1232.78125,
+      "index_count": 33,
+      "index_build_seconds": 54.13828811999974,
+      "fitness": 0.07144821576228579
+    },
+    "011000111011010010110111100100011": {
+      "explain_cost": 3193399.6500000004,
+      "index_size_mb": 719.65625,
+      "index_count": 18,
+      "index_build_seconds": 35.27311717200064,
+      "fitness": 0.041789230406087244
+    },
+    "001011100001101100000001111110100": {
+      "explain_cost": 3103323.7199999997,
+      "index_size_mb": 368.234375,
+      "index_count": 15,
+      "index_build_seconds": 20.512155353999333,
+      "fitness": 0.025670114556358706
+    },
+    "110100111011110011100001101111111": {
+      "explain_cost": 2842832.35,
+      "index_size_mb": 817.15625,
+      "index_count": 22,
+      "index_build_seconds": 38.28710667300038,
+      "fitness": 0.04798221982967339
+    },
+    "111101111110111110101000011100010": {
+      "explain_cost": 2771960.97,
+      "index_size_mb": 1159.890625,
+      "index_count": 21,
+      "index_build_seconds": 49.733155382000405,
+      "fitness": 0.06123947185224061
+    },
+    "110100110010000011000001110001111": {
+      "explain_cost": 2941759.47,
+      "index_size_mb": 534.6796875,
+      "index_count": 15,
+      "index_build_seconds": 25.113675151999814,
+      "fitness": 0.03233532481533746
+    },
+    "110111100111111100000011000110001": {
+      "explain_cost": 2756380.29,
+      "index_size_mb": 753.265625,
+      "index_count": 18,
+      "index_build_seconds": 34.008868976000485,
+      "fitness": 0.04292085582187058
+    },
+    "011000100001010001010010111010011": {
+      "explain_cost": 1887512296.8899999,
+      "index_size_mb": 269.765625,
+      "index_count": 14,
+      "index_build_seconds": 16.36837826200008,
+      "fitness": 1.019404947240521
+    },
+    "000010000100010001010100010000011": {
+      "explain_cost": 4238049.58,
+      "index_size_mb": 297.578125,
+      "index_count": 9,
+      "index_build_seconds": 9.285334567000064,
+      "fitness": 0.019769188129133055
+    },
+    "110001011001100011101000101011010": {
+      "explain_cost": 23716939.13,
+      "index_size_mb": 572.3359375,
+      "index_count": 16,
+      "index_build_seconds": 27.166738769999938,
+      "fitness": 0.045475085995731225
+    },
+    "001001111101001000000011110101011": {
+      "explain_cost": 23810228.61,
+      "index_size_mb": 888.7890625,
+      "index_count": 16,
+      "index_build_seconds": 36.39929791799932,
+      "fitness": 0.05835943562098908
+    },
+    "110111001001000110001111101000000": {
+      "explain_cost": 2827257.46,
+      "index_size_mb": 539.7890625,
+      "index_count": 15,
+      "index_build_seconds": 27.47938542799966,
+      "fitness": 0.03248189277023972
+    },
+    "000110000001100101011010001110010": {
+      "explain_cost": 3871202.39,
+      "index_size_mb": 217.75,
+      "index_count": 13,
+      "index_build_seconds": 9.464123794999978,
+      "fitness": 0.01876135516400009
+    },
+    "110100111000110011010100111111100": {
+      "explain_cost": 1774739641.5400002,
+      "index_size_mb": 757.4453125,
+      "index_count": 19,
+      "index_build_seconds": 35.049150216999806,
+      "fitness": 0.9824694587653701
+    },
+    "011001001001011100001010101110010": {
+      "explain_cost": 23714366.369999997,
+      "index_size_mb": 453.9921875,
+      "index_count": 15,
+      "index_build_seconds": 23.847302528999535,
+      "fitness": 0.04006779419161263
+    },
+    "011001111111010101000011001100111": {
+      "explain_cost": 3031971.7800000003,
+      "index_size_mb": 1023.3515625,
+      "index_count": 19,
+      "index_build_seconds": 43.0431986980002,
+      "fitness": 0.05462725455463047
+    },
+    "110011111000100100100011100100000": {
+      "explain_cost": 3118457.54,
+      "index_size_mb": 759.734375,
+      "index_count": 14,
+      "index_build_seconds": 36.79128153399961,
+      "fitness": 0.04095080114446448
+    },
+    "011111110000010111000101001111111": {
+      "explain_cost": 2857973.7100000004,
+      "index_size_mb": 623.78125,
+      "index_count": 20,
+      "index_build_seconds": 29.907310786999915,
+      "fitness": 0.03893508246112981
+    },
+    "110101110010111101110001100110010": {
+      "explain_cost": 2752630.7800000007,
+      "index_size_mb": 653.90625,
+      "index_count": 19,
+      "index_build_seconds": 31.677206115000445,
+      "fitness": 0.039495043298565055
+    },
+    "100101111011101100000010111100100": {
+      "explain_cost": 2746328.1000000006,
+      "index_size_mb": 848.8125,
+      "index_count": 17,
+      "index_build_seconds": 39.07303885500005,
+      "fitness": 0.04618472636056173
+    },
+    "000110111011000010100000011010001": {
+      "explain_cost": 2943217.1999999997,
+      "index_size_mb": 732.765625,
+      "index_count": 13,
+      "index_build_seconds": 32.91182263900009,
+      "fitness": 0.03915808321751274
+    },
+    "010001010011010001111010010110111": {
+      "explain_cost": 3113160.8600000003,
+      "index_size_mb": 366.671875,
+      "index_count": 17,
+      "index_build_seconds": 18.32264583899996,
+      "fitness": 0.02682407439105501
+    },
+    "111110101000001100100110110101011": {
+      "explain_cost": 3865596.7700000005,
+      "index_size_mb": 665.625,
+      "index_count": 18,
+      "index_build_seconds": 34.60398003699993,
+      "fitness": 0.03995391439982433
+    },
+    "000010000000000000000001000010001": {
+      "explain_cost": 4242758.779999999,
+      "index_size_mb": 44.6015625,
+      "index_count": 4,
+      "index_build_seconds": 2.963532662000034,
+      "fitness": 0.006480980466816951
+    },
+    "000011000000000000000000100000000": {
+      "explain_cost": 3210045.09,
+      "index_size_mb": 93.0546875,
+      "index_count": 3,
+      "index_build_seconds": 6.108844952000254,
+      "fitness": 0.0072929975362211515
+    },
+    "000000000010000000000000000000000": {
+      "explain_cost": 3238207.2,
+      "index_size_mb": 58.0859375,
+      "index_count": 1,
+      "index_build_seconds": 3.2642760290000297,
+      "fitness": 0.004677509331044945
+    },
+    "000001000010100000000000000000000": {
+      "explain_cost": 3052862.5100000002,
+      "index_size_mb": 110.78125,
+      "index_count": 3,
+      "index_build_seconds": 7.012181916999907,
+      "fitness": 0.00792869056894195
+    },
+    "000000000000001000001001010000000": {
+      "explain_cost": 1887548881.32,
+      "index_size_mb": 20.8515625,
+      "index_count": 4,
+      "index_build_seconds": 1.4532266609994622,
+      "fitness": 1.0032680933208653
+    },
+    "000011000010000000010000000000000": {
+      "explain_cost": 3131921.3,
+      "index_size_mb": 146.2578125,
+      "index_count": 4,
+      "index_build_seconds": 9.118058015000315,
+      "fitness": 0.010015518578911434
+    },
+    "000010000010010000000100000001000": {
+      "explain_cost": 3232869.5100000002,
+      "index_size_mb": 112.65625,
+      "index_count": 5,
+      "index_build_seconds": 7.207681437999781,
+      "fitness": 0.00931222463593467
+    },
+    "000001000010000000000000010001001": {
+      "explain_cost": 3135045.54,
+      "index_size_mb": 104.0859375,
+      "index_count": 5,
+      "index_build_seconds": 6.515593644000546,
+      "fitness": 0.008912798106042142
+    },
+    "000010000000000010100000000000000": {
+      "explain_cost": 4245462.27,
+      "index_size_mb": 47.2421875,
+      "index_count": 3,
+      "index_build_seconds": 3.0221170099994197,
+      "fitness": 0.005983452440306193
+    },
+    "000000000000000100100100010000000": {
+      "explain_cost": 1887442819.92,
+      "index_size_mb": 39.796875,
+      "index_count": 4,
+      "index_build_seconds": 1.6455542260000584,
+      "fitness": 1.0039803005814583
+    },
+    "000010000010000000000000000100000": {
+      "explain_cost": 3238142.2,
+      "index_size_mb": 118.234375,
+      "index_count": 3,
+      "index_build_seconds": 6.421458787999654,
+      "fitness": 0.00832913830075444
+    },
+    "100010000010000000000000100000000": {
+      "explain_cost": 3218816.4500000007,
+      "index_size_mb": 151.2109375,
+      "index_count": 4,
+      "index_build_seconds": 9.228796329000033,
+      "fitness": 0.010262446757889477
+    },
+    "000010000010000000000000000000010": {
+      "explain_cost": 3238142.2,
+      "index_size_mb": 101.09375,
+      "index_count": 3,
+      "index_build_seconds": 6.003608407000684,
+      "fitness": 0.007633936901479427
+    },
+    "000001000000000000000000000000000": {
+      "explain_cost": 23850670.91,
+      "index_size_mb": 40.6484375,
+      "index_count": 1,
+      "index_build_seconds": 2.873914899999363,
+      "fitness": 0.014890474512644771
+    },
+    "000010000000000010000000000000100": {
+      "explain_cost": 4246272.06,
+      "index_size_mb": 46.2421875,
+      "index_count": 3,
+      "index_build_seconds": 2.8517641540001932,
+      "fitness": 0.005943322760173904
+    },
+    "000000000010100010101000000000000": {
+      "explain_cost": 3155695.8400000003,
+      "index_size_mb": 78.6875,
+      "index_count": 5,
+      "index_build_seconds": 4.2392848239996965,
+      "fitness": 0.007893610852245362
+    },
+    "000010000010000011000011000000000": {
+      "explain_cost": 3237557.59,
+      "index_size_mb": 108.1484375,
+      "index_count": 6,
+      "index_build_seconds": 6.668812371999593,
+      "fitness": 0.00973793792706135
+    },
+    "000001000010000011000101100010100": {
+      "explain_cost": 3113696.93,
+      "index_size_mb": 115.3984375,
+      "index_count": 9,
+      "index_build_seconds": 6.934828115000528,
+      "fitness": 0.011784550571316249
+    },
+    "000011000000100010110000010000001": {
+      "explain_cost": 3137776.6,
+      "index_size_mb": 109.734375,
+      "index_count": 8,
+      "index_build_seconds": 7.075922979000097,
+      "fitness": 0.010961520062917438
+    },
+    "000000000010000001101111000001110": {
+      "explain_cost": 3232125.3400000003,
+      "index_size_mb": 68.7421875,
+      "index_count": 10,
+      "index_build_seconds": 4.196437468000113,
+      "fitness": 0.010561036302202134
+    },
+    "000010000000000011001111000011001": {
+      "explain_cost": 4241000.01,
+      "index_size_mb": 56.0859375,
+      "index_count": 10,
+      "index_build_seconds": 3.710983670999667,
+      "fitness": 0.010582203605180434
+    },
+    "000011000011001010000000000010000": {
+      "explain_cost": 3114081.03,
+      "index_size_mb": 165.515625,
+      "index_count": 7,
+      "index_build_seconds": 10.653561099000399,
+      "fitness": 0.01260532062432319
+    },
+    "000000000010000000111001010010001": {
+      "explain_cost": 3230496.5500000003,
+      "index_size_mb": 74.796875,
+      "index_count": 8,
+      "index_build_seconds": 4.227228364999974,
+      "fitness": 0.009593622408852009
+    },
+    "000000000010000010010100001010100": {
+      "explain_cost": 3229984.71,
+      "index_size_mb": 84.6640625,
+      "index_count": 7,
+      "index_build_seconds": 4.369449615000121,
+      "fitness": 0.009387490895370379
+    },
+    "000101000000000000000100000000100": {
+      "explain_cost": 23570379.43,
+      "index_size_mb": 116.328125,
+      "index_count": 4,
+      "index_build_seconds": 5.5166083109998,
+      "fitness": 0.01962963109705642
+    },
+    "000010010000000000000000000001000": {
+      "explain_cost": 4245834.27,
+      "index_size_mb": 214.8203125,
+      "index_count": 3,
+      "index_build_seconds": 8.416310491999866,
+      "fitness": 0.012780399755408163
+    },
+    "000010000000000000100100100011110": {
+      "explain_cost": 4226559.12,
+      "index_size_mb": 55.15625,
+      "index_count": 8,
+      "index_build_seconds": 3.4931258200003867,
+      "fitness": 0.009324724890058117
+    },
+    "000000000010100000000010000010011": {
+      "explain_cost": 3158908.0500000003,
+      "index_size_mb": 71.8515625,
+      "index_count": 6,
+      "index_build_seconds": 4.289749927999765,
+      "fitness": 0.008224116532982403
+    },
+    "000011000000000000011010000001101": {
+      "explain_cost": 3223171.8499999996,
+      "index_size_mb": 94.046875,
+      "index_count": 8,
+      "index_build_seconds": 6.2785407880001,
+      "fitness": 0.010370496779538949
+    },
+    "000010000000001000001010010000000": {
+      "explain_cost": 4249484.28,
+      "index_size_mb": 63.9375,
+      "index_count": 5,
+      "index_build_seconds": 4.320628186999784,
+      "fitness": 0.007874844564449701
+    },
+    "000000000010010001000100000000001": {
+      "explain_cost": 3233088.74,
+      "index_size_mb": 70.6171875,
+      "index_count": 5,
+      "index_build_seconds": 4.7138030870000875,
+      "fitness": 0.0076072912233982794
+    },
+    "000000000010000000000000010100101": {
+      "explain_cost": 3238207.2,
+      "index_size_mb": 80.5234375,
+      "index_count": 5,
+      "index_build_seconds": 3.9445557729995926,
+      "fitness": 0.008011787497638253
+    },
+    "100010000001000000000001000000010": {
+      "explain_cost": 4215835.64,
+      "index_size_mb": 95.46875,
+      "index_count": 5,
+      "index_build_seconds": 6.685082017000241,
+      "fitness": 0.009135884349699433
+    },
+    "000000000010001001010010000001000": {
+      "explain_cost": 3237594.0400000005,
+      "index_size_mb": 75.1171875,
+      "index_count": 6,
+      "index_build_seconds": 4.774020788000598,
+      "fitness": 0.008398252809280964
+    },
+    "000010001000000000001000000010000": {
+      "explain_cost": 4246272.06,
+      "index_size_mb": 267.1328125,
+      "index_count": 4,
+      "index_build_seconds": 12.771495055999367,
+      "fitness": 0.01550841908323621
+    },
+    "000011000000010000100001000001010": {
+      "explain_cost": 3219024.1399999997,
+      "index_size_mb": 96.2265625,
+      "index_count": 7,
+      "index_build_seconds": 6.883723113000087,
+      "fitness": 0.009850644054993911
+    },
+    "000000000011010010000001000001000": {
+      "explain_cost": 3213028.28,
+      "index_size_mb": 83.2578125,
+      "index_count": 6,
+      "index_build_seconds": 5.104933931000232,
+      "fitness": 0.008715411333298296
+    },
+    "000000000011000001100000010000010": {
+      "explain_cost": 3215886.0000000005,
+      "index_size_mb": 75.7734375,
+      "index_count": 6,
+      "index_build_seconds": 4.470069069000601,
+      "fitness": 0.008413368824454322
+    },
+    "000010000001100000000100000001000": {
+      "explain_cost": 4142072.2500000005,
+      "index_size_mb": 66.890625,
+      "index_count": 5,
+      "index_build_seconds": 4.381596670000363,
+      "fitness": 0.007937714007548207
+    },
+    "000100000010000000010100000100000": {
+      "explain_cost": 2957097.35,
+      "index_size_mb": 155.4375,
+      "index_count": 5,
+      "index_build_seconds": 6.438960778999899,
+      "fitness": 0.010901275950739236
+    },
+    "000010000000000000010010000000000": {
+      "explain_cost": 4246096.7,
+      "index_size_mb": 48.9765625,
+      "index_count": 3,
+      "index_build_seconds": 3.2281354850001662,
+      "fitness": 0.006054132541271212
+    },
+    "000010000000000001000000101000000": {
+      "explain_cost": 4232358.06,
+      "index_size_mb": 70.609375,
+      "index_count": 4,
+      "index_build_seconds": 3.7330208339999444,
+      "fitness": 0.00753031326633904
+    },
+    "000010000010000001111000000010001": {
+      "explain_cost": 3233944.83,
+      "index_size_mb": 112.203125,
+      "index_count": 8,
+      "index_build_seconds": 6.541641115999482,
+      "fitness": 0.011112597985120695
+    },
+    "000011000000000001000100010000000": {
+      "explain_cost": 3218557.1000000006,
+      "index_size_mb": 91.296875,
+      "index_count": 5,
+      "index_build_seconds": 6.360124982999878,
+      "fitness": 0.008438333714456042
+    },
+    "000000000010000001000000100010000": {
+      "explain_cost": 3224293.1900000004,
+      "index_size_mb": 68.7578125,
+      "index_count": 4,
+      "index_build_seconds": 3.6611245770000096,
+      "fitness": 0.006921157027201568
+    },
+    "000011000001000000100100000010000": {
+      "explain_cost": 3196803.0000000005,
+      "index_size_mb": 96.65625,
+      "index_count": 6,
+      "index_build_seconds": 6.840466110000307,
+      "fitness": 0.009250238551021719
+    },
+    "000001000010000010010010000000010": {
+      "explain_cost": 3135198.5100000002,
+      "index_size_mb": 107.96875,
+      "index_count": 6,
+      "index_build_seconds": 6.677363568000146,
+      "fitness": 0.009676421565521495
+    },
+    "000010000000000000111101000000100": {
+      "explain_cost": 4234311.76,
+      "index_size_mb": 55.6015625,
+      "index_count": 7,
+      "index_build_seconds": 3.6014187159998983,
+      "fitness": 0.0087408328232554
+    },
+    "000000000010100000000001000000100": {
+      "explain_cost": 3152182.56,
+      "index_size_mb": 71.5078125,
+      "index_count": 4,
+      "index_build_seconds": 4.045862335000493,
+      "fitness": 0.006994490194494642
+    },
+    "000011000000001010000000000000100": {
+      "explain_cost": 3223675.55,
+      "index_size_mb": 96.828125,
+      "index_count": 5,
+      "index_build_seconds": 6.624575814999844,
+      "fitness": 0.00866538568823224
+    },
+    "000000000010010000100010000000000": {
+      "explain_cost": 3240609.6200000006,
+      "index_size_mb": 70.6640625,
+      "index_count": 4,
+      "index_build_seconds": 4.648883714000476,
+      "fitness": 0.007007116267796294
+    },
+    "000010000000010001100000000000100": {
+      "explain_cost": 4245178.72,
+      "index_size_mb": 55.15625,
+      "index_count": 5,
+      "index_build_seconds": 4.02570673900027,
+      "fitness": 0.007516407486794406
+    },
+    "000000000010011000000000000000010": {
+      "explain_cost": 3238207.2,
+      "index_size_mb": 78.1484375,
+      "index_count": 4,
+      "index_build_seconds": 5.150248006999391,
+      "fitness": 0.007309399988487582
+    },
+    "000000000010100000000100010011000": {
+      "explain_cost": 3150423.14,
+      "index_size_mb": 77.0859375,
+      "index_count": 6,
+      "index_build_seconds": 4.570452987999488,
+      "fitness": 0.00843192076578042
+    },
+    "000010000000000000000110000000001": {
+      "explain_cost": 4244649.380000001,
+      "index_size_mb": 45.84375,
+      "index_count": 4,
+      "index_build_seconds": 3.244091704999846,
+      "fitness": 0.006532363586632117
+    },
+    "000001000010001000100011000000000": {
+      "explain_cost": 3134263.02,
+      "index_size_mb": 112.5,
+      "index_count": 6,
+      "index_build_seconds": 7.480624200999955,
+      "fitness": 0.009859707546859775
+    },
+    "000000000010000000001010000000000": {
+      "explain_cost": 3241419.4100000006,
+      "index_size_mb": 63.84375,
+      "index_count": 3,
+      "index_build_seconds": 3.638943713000117,
+      "fitness": 0.006124861696070178
+    },
+    "000010000000001001000000000000010": {
+      "explain_cost": 4245988.51,
+      "index_size_mb": 53.96875,
+      "index_count": 4,
+      "index_build_seconds": 3.8418536939998376,
+      "fitness": 0.0068626124450944
+    },
+    "000010000000000000000001000101000": {
+      "explain_cost": 4242320.989999999,
+      "index_size_mb": 61.59375,
+      "index_count": 4,
+      "index_build_seconds": 3.2617269229995145,
+      "fitness": 0.007169929499365209
+    },
+    "100011000010000000000000000001000": {
+      "explain_cost": 3129285.25,
+      "index_size_mb": 182.53125,
+      "index_count": 5,
+      "index_build_seconds": 11.918908530999943,
+      "fitness": 0.012091385966769945
+    },
+    "000010000000000100000000000001001": {
+      "explain_cost": 4160633.68,
+      "index_size_mb": 75.2421875,
+      "index_count": 4,
+      "index_build_seconds": 3.746377864999886,
+      "fitness": 0.007680215483597333
+    },
+    "000011000000000000001000000010010": {
+      "explain_cost": 3223675.55,
+      "index_size_mb": 88.1953125,
+      "index_count": 5,
+      "index_build_seconds": 5.783261184999901,
+      "fitness": 0.008315250070092364
+    },
+    "000010000010000000100010000000100": {
+      "explain_cost": 3240544.63,
+      "index_size_mb": 103.5625,
+      "index_count": 5,
+      "index_build_seconds": 6.441603582000425,
+      "fitness": 0.008947460169709664
+    },
+    "000001000011000000000100000000010": {
+      "explain_cost": 3109311.12,
+      "index_size_mb": 110.515625,
+      "index_count": 5,
+      "index_build_seconds": 7.027763064999817,
+      "fitness": 0.009159944095627749
+    },
+    "000010000000010000000000100000000": {
+      "explain_cost": 4232641.609999999,
+      "index_size_mb": 62.515625,
+      "index_count": 3,
+      "index_build_seconds": 4.06447118899996,
+      "fitness": 0.006596130935217118
+    },
+    "000010000010000000001001010000100": {
+      "explain_cost": 3234628.92,
+      "index_size_mb": 112.0078125,
+      "index_count": 6,
+      "index_build_seconds": 6.519518392000464,
+      "fitness": 0.00989291757440729
+    },
+    "000001000010010000000000000100100": {
+      "explain_cost": 3135373.8800000004,
+      "index_size_mb": 126.015625,
+      "index_count": 5,
+      "index_build_seconds": 7.495629201999691,
+      "fitness": 0.00980241158569952
+    },
+    "000000000010000000000011101000000": {
+      "explain_cost": 3224275.6700000004,
+      "index_size_mb": 87.4921875,
+      "index_count": 5,
+      "index_build_seconds": 4.472833484999683,
+      "fitness": 0.008287050172486075
+    },
+    "000001000010000001001000000001000": {
+      "explain_cost": 3134761.99,
+      "index_size_mb": 104.1484375,
+      "index_count": 5,
+      "index_build_seconds": 6.333483891000469,
+      "fitness": 0.008915182803548893
+    },
+    "000010000000100000000000000000000": {
+      "explain_cost": 4163760.6999999997,
+      "index_size_mb": 55.0390625,
+      "index_count": 2,
+      "index_build_seconds": 3.454588418999265,
+      "fitness": 0.005650338518936127
+    },
+    "000000000010000100000000000000000": {
+      "explain_cost": 3153006.6100000003,
+      "index_size_mb": 90.234375,
+      "index_count": 2,
+      "index_build_seconds": 4.166735345000234,
+      "fitness": 0.006542330509308895
+    },
+    "000011000000000001000010000000011": {
+      "explain_cost": 3226604.2199999997,
+      "index_size_mb": 86.1484375,
+      "index_count": 6,
+      "index_build_seconds": 6.091067923000082,
+      "fitness": 0.008839843665375765
+    },
+    "000010000000000000000000000010000": {
+      "explain_cost": 4246272.06,
+      "index_size_mb": 43.2265625,
+      "index_count": 2,
+      "index_build_seconds": 2.811409017999722,
+      "fitness": 0.005214952336373938
+    },
+    "000011000000000000000000001011001": {
+      "explain_cost": 3223347.21,
+      "index_size_mb": 101.15625,
+      "index_count": 6,
+      "index_build_seconds": 6.2685354939994795,
+      "fitness": 0.009446815450443726
+    },
+    "000000000010001000000000000000001": {
+      "explain_cost": 3238207.2,
+      "index_size_mb": 68.0390625,
+      "index_count": 3,
+      "index_build_seconds": 4.065531361000467,
+      "fitness": 0.006293316314668604
+    },
+    "000000000010000010000001010000000": {
+      "explain_cost": 3234693.92,
+      "index_size_mb": 67.9296875,
+      "index_count": 4,
+      "index_build_seconds": 3.729059837999557,
+      "fitness": 0.00689307952461972
+    },
+    "000010000010000010000000010010000": {
+      "explain_cost": 3238142.2,
+      "index_size_mb": 109.796875,
+      "index_count": 5,
+      "index_build_seconds": 6.372752607000621,
+      "fitness": 0.009199045515055682
+    },
+    "000001000010000000110000000010000": {
+      "explain_cost": 3131176.5100000002,
+      "index_size_mb": 104.515625,
+      "index_count": 5,
+      "index_build_seconds": 6.367893726000148,
+      "fitness": 0.008928175910426134
+    },
+    "000010000000000000000000001001000": {
+      "explain_cost": 4245834.27,
+      "index_size_mb": 60.2578125,
+      "index_count": 3,
+      "index_build_seconds": 3.260042719000012,
+      "fitness": 0.006511546299046784
+    },
+    "000010000000000000010000000000001": {
+      "explain_cost": 4242884.4799999995,
+      "index_size_mb": 47.5390625,
+      "index_count": 3,
+      "index_build_seconds": 2.951734174000194,
+      "fitness": 0.005994127624545662
+    },
+    "000010000000000000000000000000000": {
+      "explain_cost": 4246272.06,
+      "index_size_mb": 42.9921875,
+      "index_count": 1,
+      "index_build_seconds": 2.8388259920002383,
+      "fitness": 0.004599385785929444
+    },
+    "000000000010000000000000100000000": {
+      "explain_cost": 3224576.7400000007,
+      "index_size_mb": 67.5,
+      "index_count": 2,
+      "index_build_seconds": 3.5465091229998507,
+      "fitness": 0.005658170801215777
+    },
+    "001010000000000000000000000000000": {
+      "explain_cost": 4245070.93,
+      "index_size_mb": 83.7109375,
+      "index_count": 2,
+      "index_build_seconds": 5.711749478999991,
+      "fitness": 0.006856309453683362
+    },
+    "100000000010000000000000000000000": {
+      "explain_cost": 3232511.9100000006,
+      "index_size_mb": 98.8046875,
+      "index_count": 2,
+      "index_build_seconds": 6.138272654000502,
+      "fitness": 0.0069320520529703635
+    },
+    "000011000000000001010001000000000": {
+      "explain_cost": 3216774.69,
+      "index_size_mb": 90.5546875,
+      "index_count": 5,
+      "index_build_seconds": 6.068154141000377,
+      "fitness": 0.008407287260274073
+    },
+    "000011000000100000000010000000000": {
+      "explain_cost": 3144376.4,
+      "index_size_mb": 97.140625,
+      "index_count": 4,
+      "index_build_seconds": 6.627583391999906,
+      "fitness": 0.008029988046170888
+    },
+    "000010000010101000000000000000001": {
+      "explain_cost": 3155630.84,
+      "index_size_mb": 123.078125,
+      "index_count": 5,
+      "index_build_seconds": 7.506851668000309,
+      "fitness": 0.009694002282423569
+    },
+    "000011000000000000000000000100000": {
+      "explain_cost": 3223675.55,
+      "index_size_mb": 100.796875,
+      "index_count": 3,
+      "index_build_seconds": 6.031195090000438,
+      "fitness": 0.007614231801011532
+    },
+    "010010000000000000000000000000010": {
+      "explain_cost": 4246272.06,
+      "index_size_mb": 83.6953125,
+      "index_count": 3,
+      "index_build_seconds": 5.818298166999739,
+      "fitness": 0.0074623726727192155
+    },
+    "000010000000000000000100000000000": {
+      "explain_cost": 4241437.16,
+      "index_size_mb": 44.375,
+      "index_count": 2,
+      "index_build_seconds": 2.9849103629994715,
+      "fitness": 0.005258969998534169
+    },
+    "000000000010000000000000000001000": {
+      "explain_cost": 3237769.4100000006,
+      "index_size_mb": 58.171875,
+      "index_count": 2,
+      "index_build_seconds": 3.269825284000035,
+      "fitness": 0.005286823514762685
+    },
+    "000010000000000001000000010000000": {
+      "explain_cost": 4245988.51,
+      "index_size_mb": 49.265625,
+      "index_count": 3,
+      "index_build_seconds": 3.1953751900000498,
+      "fitness": 0.00606579922173044
+    },
+    "010000000010000000100000000000000": {
+      "explain_cost": 3237397.41,
+      "index_size_mb": 99.7890625,
+      "index_count": 3,
+      "index_build_seconds": 6.263771404000181,
+      "fitness": 0.007580625897967005
+    },
+    "000010000000000000000000000000010": {
+      "explain_cost": 4246272.06,
+      "index_size_mb": 43.0078125,
+      "index_count": 2,
+      "index_build_seconds": 2.8175421589994585,
+      "fitness": 0.005206080121615642
+    },
+    "000010000010000000010000000001000": {
+      "explain_cost": 3234316.8299999996,
+      "index_size_mb": 105.6953125,
+      "index_count": 4,
+      "index_build_seconds": 6.167342990000179,
+      "fitness": 0.008424604252440987
+    },
+    "001000000010000000000000000000000": {
+      "explain_cost": 3237006.0700000003,
+      "index_size_mb": 98.8046875,
+      "index_count": 2,
+      "index_build_seconds": 6.184751800999948,
+      "fitness": 0.006934432998798865
+    }
+  },
+  "status": "completed",
+  "index_prefix": "bg_3113db943425_",
+  "database_metadata": {
+    "postgres_version": "PostgreSQL 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit",
+    "planner_settings": {
+      "effective_cache_size": {
+        "value": "524288",
+        "unit": "8kB"
+      },
+      "jit": {
+        "value": "on",
+        "unit": null
+      },
+      "max_parallel_workers_per_gather": {
+        "value": "2",
+        "unit": null
+      },
+      "random_page_cost": {
+        "value": "4",
+        "unit": null
+      },
+      "seq_page_cost": {
+        "value": "1",
+        "unit": null
+      },
+      "shared_buffers": {
+        "value": "16384",
+        "unit": "8kB"
+      },
+      "work_mem": {
+        "value": "4096",
+        "unit": "kB"
+      }
+    },
+    "table_statistics": [
+      {
+        "table": "customer",
+        "estimated_rows": 150000,
+        "last_analyze": "2026-10-08 14:40:49.177601+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "lineitem",
+        "estimated_rows": 6001379,
+        "last_analyze": "2026-10-08 14:40:49.679583+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "nation",
+        "estimated_rows": 25,
+        "last_analyze": "2026-10-08 14:40:49.682666+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "orders",
+        "estimated_rows": 1500000,
+        "last_analyze": "2026-10-08 14:40:50.106093+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "part",
+        "estimated_rows": 200000,
+        "last_analyze": "2026-10-08 14:40:50.466150+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "partsupp",
+        "estimated_rows": 800000,
+        "last_analyze": "2026-10-08 14:40:50.706176+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "region",
+        "estimated_rows": 5,
+        "last_analyze": "2026-10-08 14:40:50.711497+00:00",
+        "last_autoanalyze": "None"
+      },
+      {
+        "table": "supplier",
+        "estimated_rows": 10000,
+        "last_analyze": "2026-10-08 14:40:50.851499+00:00",
+        "last_autoanalyze": "None"
+      }
+    ],
+    "existing_indexes_preserved": [
+      {
+        "table": "customer",
+        "index_name": "customer_pkey",
+        "definition": "CREATE UNIQUE INDEX customer_pkey ON public.customer USING btree (c_custkey)"
+      },
+      {
+        "table": "lineitem",
+        "index_name": "idx_lineitem_composite",
+        "definition": "CREATE INDEX idx_lineitem_composite ON public.lineitem USING btree (l_shipdate, l_discount, l_extendedprice)"
+      },
+      {
+        "table": "lineitem",
+        "index_name": "lineitem_pkey",
+        "definition": "CREATE UNIQUE INDEX lineitem_pkey ON public.lineitem USING btree (l_orderkey, l_linenumber)"
+      },
+      {
+        "table": "nation",
+        "index_name": "nation_pkey",
+        "definition": "CREATE UNIQUE INDEX nation_pkey ON public.nation USING btree (n_nationkey)"
+      },
+      {
+        "table": "orders",
+        "index_name": "orders_pkey",
+        "definition": "CREATE UNIQUE INDEX orders_pkey ON public.orders USING btree (o_orderkey)"
+      },
+      {
+        "table": "part",
+        "index_name": "part_pkey",
+        "definition": "CREATE UNIQUE INDEX part_pkey ON public.part USING btree (p_partkey)"
+      },
+      {
+        "table": "partsupp",
+        "index_name": "partsupp_pkey",
+        "definition": "CREATE UNIQUE INDEX partsupp_pkey ON public.partsupp USING btree (ps_partkey, ps_suppkey)"
+      },
+      {
+        "table": "partsupp",
+        "index_name": "partsupp_ps_suppkey_idx",
+        "definition": "CREATE INDEX partsupp_ps_suppkey_idx ON public.partsupp USING btree (ps_suppkey)"
+      },
+      {
+        "table": "region",
+        "index_name": "region_pkey",
+        "definition": "CREATE UNIQUE INDEX region_pkey ON public.region USING btree (r_regionkey)"
+      },
+      {
+        "table": "supplier",
+        "index_name": "supplier_pkey",
+        "definition": "CREATE UNIQUE INDEX supplier_pkey ON public.supplier USING btree (s_suppkey)"
+      }
+    ]
+  },
+  "baselines": {
+    "candidate_free": {
+      "explain_cost": 1887552394.6,
+      "index_size_mb": 0.0,
+      "index_count": 0,
+      "index_build_seconds": 0.0008109019991024979,
+      "fitness": 1.0
+    },
+    "all_candidates": {
+      "explain_cost": 2733583.13,
+      "index_size_mb": 1232.78125,
+      "index_count": 33,
+      "index_build_seconds": 54.13828811999974,
+      "fitness": 0.07144821576228579
+    }
+  },
+  "candidate_sizes_mb": [
+    40.71875,
+    40.6875,
+    40.71875,
+    74.28125,
+    42.9921875,
+    40.6484375,
+    128.75,
+    171.7421875,
+    219.6015625,
+    232.2578125,
+    58.0859375,
+    10.3828125,
+    12.046875,
+    10.109375,
+    9.9375,
+    32.1484375,
+    3.234375,
+    1.0234375,
+    1.015625,
+    4.53125,
+    4.3046875,
+    1.3828125,
+    1.453125,
+    1.359375,
+    9.4140625,
+    5.25,
+    17.1796875,
+    17.15625,
+    0.234375,
+    0.0859375,
+    0.015625,
+    0.015625,
+    0.015625
+  ],
+  "warmup_bits": [
+    "000000000000000000000000000000000",
+    "111111111111111111111111111111111",
+    "011000111011010010110111100100011",
+    "001011100001101100000001111110100",
+    "110100111011110011100001101111111",
+    "111101111110111110101000011100010",
+    "110100110010000011000001110001111",
+    "110111100111111100000011000110001",
+    "011000100001010001010010111010011",
+    "000010000100010001010100010000011",
+    "110001011001100011101000101011010",
+    "001001111101001000000011110101011",
+    "110111001001000110001111101000000",
+    "000110000001100101011010001110010",
+    "110100111000110011010100111111100",
+    "011001001001011100001010101110010",
+    "011001111111010101000011001100111",
+    "110011111000100100100011100100000",
+    "011111110000010111000101001111111",
+    "110101110010111101110001100110010",
+    "100101111011101100000010111100100",
+    "000110111011000010100000011010001",
+    "010001010011010001111010010110111",
+    "111110101000001100100110110101011"
+  ],
+  "search_seconds": 1246.7347824500002,
+  "final_best": {
+    "bits": "000010000000000000000000000000000",
+    "indexes": [
+      "lineitem(l_partkey)"
+    ],
+    "search_metrics": {
+      "explain_cost": 4246272.06,
+      "index_size_mb": 42.9921875,
+      "index_count": 1,
+      "index_build_seconds": 2.8388259920002383,
+      "fitness": 0.004599385785929444
+    },
+    "remeasured_metrics": {
+      "explain_cost": 4246272.06,
+      "index_size_mb": 42.9921875,
+      "index_count": 1,
+      "index_build_seconds": 2.7907022580002376,
+      "fitness": 0.004599385785929444
+    },
+    "cost_reduction_percent": 99.7750381884949
+  },
+  "accounting": {
+    "search_configuration_evaluations": 120,
+    "search_optimizer_calls": 2640,
+    "final_validation_configuration_evaluations": 1,
+    "final_validation_optimizer_calls": 22,
+    "explain_analyze_calls": 0,
+    "gp_predicted_configurations": 105501,
+    "gp_fit_seconds": 20.48128849800287
+  },
+  "online_predictions_before_measurement": [
+    {
+      "bits": "000010000000000000000001000010001",
+      "predicted_normalized_cost": 0.1253111724355422,
+      "predicted_std": 0.21835113065798112,
+      "actual_normalized_cost": 0.002247756826320629
+    },
+    {
+      "bits": "000011000000000000000000100000000",
+      "predicted_normalized_cost": 0.12038866256477787,
+      "predicted_std": 0.21107668968311458,
+      "actual_normalized_cost": 0.0017006389328229777
+    },
+    {
+      "bits": "000000000010000000000000000000000",
+      "predicted_normalized_cost": 0.11582373867877689,
+      "predicted_std": 0.20519550698252365,
+      "actual_normalized_cost": 0.0017155588418440823
+    },
+    {
+      "bits": "000001000010100000000000000000000",
+      "predicted_normalized_cost": 0.0023774206246553464,
+      "predicted_std": 0.0254060850321952,
+      "actual_normalized_cost": 0.001617365705309042
+    },
+    {
+      "bits": "000000000000001000001001010000000",
+      "predicted_normalized_cost": 0.10766963653335129,
+      "predicted_std": 0.1962903721043434,
+      "actual_normalized_cost": 0.9999981387112696
+    },
+    {
+      "bits": "000011000010000000010000000000000",
+      "predicted_normalized_cost": 0.002504004606199206,
+      "predicted_std": 0.023958045592036632,
+      "actual_normalized_cost": 0.0016592499943100653
+    },
+    {
+      "bits": "000010000010010000000100000001000",
+      "predicted_normalized_cost": 0.0026866981751840213,
+      "predicted_std": 0.024255312613206823,
+      "actual_normalized_cost": 0.0017127310051094464
+    },
+    {
+      "bits": "000001000010000000000000010001001",
+      "predicted_normalized_cost": 0.0023557037280754756,
+      "predicted_std": 0.02020504527571203,
+      "actual_normalized_cost": 0.0016609051748544242
+    },
+    {
+      "bits": "000010000000000010100000000000000",
+      "predicted_normalized_cost": 0.002909353149193314,
+      "predicted_std": 0.02031917694335232,
+      "actual_normalized_cost": 0.002249189099145338
+    },
+    {
+      "bits": "000000000000000100100100010000000",
+      "predicted_normalized_cost": 0.12079361297502789,
+      "predicted_std": 0.1789227819038079,
+      "actual_normalized_cost": 0.9999419488008315
+    },
+    {
+      "bits": "000010000010000000000000000100000",
+      "predicted_normalized_cost": 0.0025748339780452822,
+      "predicted_std": 0.02013676452151906,
+      "actual_normalized_cost": 0.0017155244057138928
+    },
+    {
+      "bits": "100010000010000000000000100000000",
+      "predicted_normalized_cost": 0.002636324496444159,
+      "predicted_std": 0.02023176750923839,
+      "actual_normalized_cost": 0.0017052858819752736
+    },
+    {
+      "bits": "000010000010000000000000000000010",
+      "predicted_normalized_cost": 0.05620040685583812,
+      "predicted_std": 0.20320478948999307,
+      "actual_normalized_cost": 0.0017155244057138928
+    },
+    {
+      "bits": "000001000000000000000000000000000",
+      "predicted_normalized_cost": 0.013517765990445185,
+      "predicted_std": 0.021487727925495817,
+      "actual_normalized_cost": 0.012635766285605178
+    },
+    {
+      "bits": "000010000000000010000000000000100",
+      "predicted_normalized_cost": 0.003750980590202291,
+      "predicted_std": 0.024461787239446035,
+      "actual_normalized_cost": 0.0022496181150509715
+    },
+    {
+      "bits": "000000000010100010101000000000000",
+      "predicted_normalized_cost": 0.0016248658725894483,
+      "predicted_std": 0.009203997300656477,
+      "actual_normalized_cost": 0.0016718454274583137
+    },
+    {
+      "bits": "000010000010000011000011000000000",
+      "predicted_normalized_cost": 0.0016429581069521415,
+      "predicted_std": 0.009241118021267885,
+      "actual_normalized_cost": 0.001715214687158968
+    },
+    {
+      "bits": "000001000010000011000101100010100",
+      "predicted_normalized_cost": 0.0017288075651647195,
+      "predicted_std": 0.01125926762051023,
+      "actual_normalized_cost": 0.0016495949669571098
+    },
+    {
+      "bits": "000011000000100010110000010000001",
+      "predicted_normalized_cost": 0.0016091372666689474,
+      "predicted_std": 0.009195936816593931,
+      "actual_normalized_cost": 0.0016623520538961998
+    },
+    {
+      "bits": "000000000010000001101111000001110",
+      "predicted_normalized_cost": 0.0017401396795006102,
+      "predicted_std": 0.007578236773085166,
+      "actual_normalized_cost": 0.0017123367538017058
+    },
+    {
+      "bits": "000010000000000011001111000011001",
+      "predicted_normalized_cost": 0.0022869772598637234,
+      "predicted_std": 0.007480811746981316,
+      "actual_normalized_cost": 0.002246825053509961
+    },
+    {
+      "bits": "000011000011001010000000000010000",
+      "predicted_normalized_cost": 0.0016222144690811874,
+      "predicted_std": 0.010254925681201284,
+      "actual_normalized_cost": 0.0016497984579971986
+    },
+    {
+      "bits": "000000000010000000111001010010001",
+      "predicted_normalized_cost": 0.0017452720485483242,
+      "predicted_std": 0.006217707899553056,
+      "actual_normalized_cost": 0.0017114738426556842
+    },
+    {
+      "bits": "000000000010000010010100001010100",
+      "predicted_normalized_cost": 0.0016698243451272604,
+      "predicted_std": 0.006480076030659306,
+      "actual_normalized_cost": 0.0017112026766729733
+    },
+    {
+      "bits": "000101000000000000000100000000100",
+      "predicted_normalized_cost": 0.013579677611984989,
+      "predicted_std": 0.020588082056638923,
+      "actual_normalized_cost": 0.012487271610277557
+    },
+    {
+      "bits": "000010010000000000000000000001000",
+      "predicted_normalized_cost": 0.0032567616343819328,
+      "predicted_std": 0.020640393910111274,
+      "actual_normalized_cost": 0.002249386179767346
+    },
+    {
+      "bits": "000010000000000000100100100011110",
+      "predicted_normalized_cost": 0.00222445085833943,
+      "predicted_std": 0.0054551029975911545,
+      "actual_normalized_cost": 0.002239174463231613
+    },
+    {
+      "bits": "000000000010100000000010000010011",
+      "predicted_normalized_cost": 0.001699476251904794,
+      "predicted_std": 0.004873384868247072,
+      "actual_normalized_cost": 0.0016735472133314845
+    },
+    {
+      "bits": "000011000000000000011010000001101",
+      "predicted_normalized_cost": 0.0017384293843266951,
+      "predicted_std": 0.006117762224653596,
+      "actual_normalized_cost": 0.0017075933146126188
+    },
+    {
+      "bits": "000010000000001000001010010000000",
+      "predicted_normalized_cost": 0.00219957732475011,
+      "predicted_std": 0.004577720750030597,
+      "actual_normalized_cost": 0.0022513199062220088
+    },
+    {
+      "bits": "000000000010010001000100000000001",
+      "predicted_normalized_cost": 0.001713230778406169,
+      "predicted_std": 0.004206060992551567,
+      "actual_normalized_cost": 0.0017128471502297763
+    },
+    {
+      "bits": "000000000010000000000000010100101",
+      "predicted_normalized_cost": 0.0016938042211207954,
+      "predicted_std": 0.0070858346450878495,
+      "actual_normalized_cost": 0.0017155588418440823
+    },
+    {
+      "bits": "100010000001000000000001000000010",
+      "predicted_normalized_cost": 0.0021115511021672223,
+      "predicted_std": 0.007846340511292856,
+      "actual_normalized_cost": 0.002233493307026
+    },
+    {
+      "bits": "000000000010001001010010000001000",
+      "predicted_normalized_cost": 0.001737402080072059,
+      "predicted_std": 0.004328935548922284,
+      "actual_normalized_cost": 0.0017152339978812054
+    },
+    {
+      "bits": "000010001000000000001000000010000",
+      "predicted_normalized_cost": 0.0021189829950040845,
+      "predicted_std": 0.008013545373316736,
+      "actual_normalized_cost": 0.0022496181150509715
+    },
+    {
+      "bits": "000011000000010000100001000001010",
+      "predicted_normalized_cost": 0.0016759025124870042,
+      "predicted_std": 0.004892867138224732,
+      "actual_normalized_cost": 0.001705395913358028
+    },
+    {
+      "bits": "000000000011010010000001000001000",
+      "predicted_normalized_cost": 0.001697008773399289,
+      "predicted_std": 0.0043254463867526145,
+      "actual_normalized_cost": 0.0017022193869648252
+    },
+    {
+      "bits": "000000000011000001100000010000010",
+      "predicted_normalized_cost": 0.0017032718523951745,
+      "predicted_std": 0.004063086575774617,
+      "actual_normalized_cost": 0.001703733368779675
+    },
+    {
+      "bits": "000010000001100000000100000001000",
+      "predicted_normalized_cost": 0.002218899042537109,
+      "predicted_std": 0.0039901210421241,
+      "actual_normalized_cost": 0.0021944144500835256
+    },
+    {
+      "bits": "000100000010000000010100000100000",
+      "predicted_normalized_cost": 0.0016143894197855613,
+      "predicted_std": 0.006798147275946426,
+      "actual_normalized_cost": 0.0015666306050416432
+    },
+    {
+      "bits": "000010000000000000010010000000000",
+      "predicted_normalized_cost": 0.0022135005667438673,
+      "predicted_std": 0.0027692823541928045,
+      "actual_normalized_cost": 0.002249525211669587
+    },
+    {
+      "bits": "000010000000000001000000101000000",
+      "predicted_normalized_cost": 0.002219101263628509,
+      "predicted_std": 0.003711786481047504,
+      "actual_normalized_cost": 0.0022422466640439394
+    },
+    {
+      "bits": "000010000010000001111000000010001",
+      "predicted_normalized_cost": 0.0017256201755014577,
+      "predicted_std": 0.005014979425474172,
+      "actual_normalized_cost": 0.0017133006952558371
+    },
+    {
+      "bits": "000011000000000001000100010000000",
+      "predicted_normalized_cost": 0.0016663070075102204,
+      "predicted_std": 0.003628196647493322,
+      "actual_normalized_cost": 0.0017051484818158174
+    },
+    {
+      "bits": "000000000010000001000000100010000",
+      "predicted_normalized_cost": 0.0017043114506787166,
+      "predicted_std": 0.0028542813763310785,
+      "actual_normalized_cost": 0.0017081873855391842
+    },
+    {
+      "bits": "000011000001000000100100000010000",
+      "predicted_normalized_cost": 0.001684264707442748,
+      "predicted_std": 0.003704012361521349,
+      "actual_normalized_cost": 0.001693623450742648
+    },
+    {
+      "bits": "000001000010000010010010000000010",
+      "predicted_normalized_cost": 0.0016459877560658365,
+      "predicted_std": 0.003931417684201388,
+      "actual_normalized_cost": 0.0016609862163134259
+    },
+    {
+      "bits": "000010000000000000111101000000100",
+      "predicted_normalized_cost": 0.002275607839847038,
+      "predicted_std": 0.003716847686848503,
+      "actual_normalized_cost": 0.002243281708160113
+    },
+    {
+      "bits": "000000000010100000000001000000100",
+      "predicted_normalized_cost": 0.0016961019944057576,
+      "predicted_std": 0.0026172128488885786,
+      "actual_normalized_cost": 0.001669984138727971
+    },
+    {
+      "bits": "000011000000001010000000000000100",
+      "predicted_normalized_cost": 0.0016717927060988513,
+      "predicted_std": 0.003366730694126946,
+      "actual_normalized_cost": 0.0017078601681322569
+    },
+    {
+      "bits": "000000000010010000100010000000000",
+      "predicted_normalized_cost": 0.001739691156120951,
+      "predicted_std": 0.0026810123887295177,
+      "actual_normalized_cost": 0.0017168316118116199
+    },
+    {
+      "bits": "000010000000010001100000000000100",
+      "predicted_normalized_cost": 0.002252103328645075,
+      "predicted_std": 0.0029056424949069756,
+      "actual_normalized_cost": 0.0022490388781497193
+    },
+    {
+      "bits": "000000000010011000000000000000010",
+      "predicted_normalized_cost": 0.0017098887824697345,
+      "predicted_std": 0.002802180357386485,
+      "actual_normalized_cost": 0.0017155588418440823
+    },
+    {
+      "bits": "000000000010100000000100010011000",
+      "predicted_normalized_cost": 0.0016758327757440544,
+      "predicted_std": 0.003370352995592165,
+      "actual_normalized_cost": 0.001669052021556001
+    },
+    {
+      "bits": "000010000000000000000110000000001",
+      "predicted_normalized_cost": 0.002240575108716669,
+      "predicted_std": 0.0020963973045865143,
+      "actual_normalized_cost": 0.0022487584409011884
+    },
+    {
+      "bits": "000001000010001000100011000000000",
+      "predicted_normalized_cost": 0.0016362461512812454,
+      "predicted_std": 0.00371356004804206,
+      "actual_normalized_cost": 0.0016604906062298718
+    },
+    {
+      "bits": "000000000010000000001010000000000",
+      "predicted_normalized_cost": 0.0017361650589087368,
+      "predicted_std": 0.0016927331593980766,
+      "actual_normalized_cost": 0.0017172606277172534
+    },
+    {
+      "bits": "000010000000001001000000000000010",
+      "predicted_normalized_cost": 0.002236916726091387,
+      "predicted_std": 0.002421684757672264,
+      "actual_normalized_cost": 0.0022494678940553525
+    },
+    {
+      "bits": "000010000000000000000001000101000",
+      "predicted_normalized_cost": 0.002207323826276905,
+      "predicted_std": 0.0025467162117599035,
+      "actual_normalized_cost": 0.002247524891037003
+    },
+    {
+      "bits": "100011000010000000000000000001000",
+      "predicted_normalized_cost": 0.0014958371383491029,
+      "predicted_std": 0.006496674433125236,
+      "actual_normalized_cost": 0.0016578534502948944
+    },
+    {
+      "bits": "000010000000000100000000000001001",
+      "predicted_normalized_cost": 0.002202313519241314,
+      "predicted_std": 0.002500042000495931,
+      "actual_normalized_cost": 0.0022042480473140453
+    },
+    {
+      "bits": "000011000000000000001000000010010",
+      "predicted_normalized_cost": 0.0016985335911493399,
+      "predicted_std": 0.0029450552350603755,
+      "actual_normalized_cost": 0.0017078601681322569
+    },
+    {
+      "bits": "000010000010000000100010000000100",
+      "predicted_normalized_cost": 0.001714681198007599,
+      "predicted_std": 0.003033275912926896,
+      "actual_normalized_cost": 0.0017167971809792962
+    },
+    {
+      "bits": "000001000011000000000100000000010",
+      "predicted_normalized_cost": 0.001659119931022364,
+      "predicted_std": 0.003037840002382351,
+      "actual_normalized_cost": 0.0016472714235087015
+    },
+    {
+      "bits": "000010000000010000000000100000000",
+      "predicted_normalized_cost": 0.0022688648587068094,
+      "predicted_std": 0.0019038726958611296,
+      "actual_normalized_cost": 0.0022423968850395584
+    },
+    {
+      "bits": "000010000010000000001001010000100",
+      "predicted_normalized_cost": 0.001722697893410348,
+      "predicted_std": 0.003365291187737917,
+      "actual_normalized_cost": 0.0017136631169835503
+    },
+    {
+      "bits": "000001000010010000000000000100100",
+      "predicted_normalized_cost": 0.0016528098832747987,
+      "predicted_std": 0.0031366956619528507,
+      "actual_normalized_cost": 0.0016610791249926772
+    },
+    {
+      "bits": "000000000010000000000011101000000",
+      "predicted_normalized_cost": 0.001717885286734118,
+      "predicted_std": 0.0025246673653399228,
+      "actual_normalized_cost": 0.0017081781036776317
+    },
+    {
+      "bits": "000001000010000001001000000001000",
+      "predicted_normalized_cost": 0.0016603386033257964,
+      "predicted_std": 0.0028113538921514416,
+      "actual_normalized_cost": 0.0016607549538588053
+    },
+    {
+      "bits": "000010000000100000000000000000000",
+      "predicted_normalized_cost": 0.0022189980563194836,
+      "predicted_std": 0.0012904358355194966,
+      "actual_normalized_cost": 0.002205904700665203
+    },
+    {
+      "bits": "000000000010000100000000000000000",
+      "predicted_normalized_cost": 0.0017205085043629428,
+      "predicted_std": 0.0017606610814888163,
+      "actual_normalized_cost": 0.0016704207093907815
+    },
+    {
+      "bits": "000011000000000001000010000000011",
+      "predicted_normalized_cost": 0.0016996868757467448,
+      "predicted_std": 0.002708614167942679,
+      "actual_normalized_cost": 0.0017094117383076746
+    },
+    {
+      "bits": "000010000000000000000000000010000",
+      "predicted_normalized_cost": 0.002246565136473415,
+      "predicted_std": 0.0010876666373006976,
+      "actual_normalized_cost": 0.0022496181150509715
+    },
+    {
+      "bits": "000011000000000000000000001011001",
+      "predicted_normalized_cost": 0.0016603001614361734,
+      "predicted_std": 0.002780147573577638,
+      "actual_normalized_cost": 0.001707686217994004
+    },
+    {
+      "bits": "000000000010001000000000000000001",
+      "predicted_normalized_cost": 0.0017388673788592407,
+      "predicted_std": 0.0013225848399671665,
+      "actual_normalized_cost": 0.0017155588418440823
+    },
+    {
+      "bits": "000000000010000010000001010000000",
+      "predicted_normalized_cost": 0.001719655592431528,
+      "predicted_std": 0.0016913063475867678,
+      "actual_normalized_cost": 0.0017136975531137396
+    },
+    {
+      "bits": "000010000010000010000000010010000",
+      "predicted_normalized_cost": 0.0016985066967839732,
+      "predicted_std": 0.0026883275848566843,
+      "actual_normalized_cost": 0.0017155244057138928
+    },
+    {
+      "bits": "000001000010000000110000000010000",
+      "predicted_normalized_cost": 0.0016339439687827542,
+      "predicted_std": 0.002604546031483437,
+      "actual_normalized_cost": 0.0016588554145346216
+    },
+    {
+      "bits": "000010000000000000000000001001000",
+      "predicted_normalized_cost": 0.0022469079898132585,
+      "predicted_std": 0.001425920179933435,
+      "actual_normalized_cost": 0.002249386179767346
+    },
+    {
+      "bits": "000010000000000000010000000000001",
+      "predicted_normalized_cost": 0.0022372494577134333,
+      "predicted_std": 0.001044055354174531,
+      "actual_normalized_cost": 0.0022478234204985495
+    },
+    {
+      "bits": "000010000000000000000000000000000",
+      "predicted_normalized_cost": 0.0022555913305267253,
+      "predicted_std": 0.0003615371837254533,
+      "actual_normalized_cost": 0.0022496181150509715
+    },
+    {
+      "bits": "000000000010000000000000100000000",
+      "predicted_normalized_cost": 0.0017091780408588775,
+      "predicted_std": 0.0008290826346190229,
+      "actual_normalized_cost": 0.0017083376065348034
+    },
+    {
+      "bits": "001010000000000000000000000000000",
+      "predicted_normalized_cost": 0.0022390249041396096,
+      "predicted_std": 0.0016070517191985449,
+      "actual_normalized_cost": 0.0022489817724501327
+    },
+    {
+      "bits": "100000000010000000000000000000000",
+      "predicted_normalized_cost": 0.0015738383337673412,
+      "predicted_std": 0.004041102420950042,
+      "actual_normalized_cost": 0.0017125415534147424
+    },
+    {
+      "bits": "000011000000000001010001000000000",
+      "predicted_normalized_cost": 0.0016979670908821506,
+      "predicted_std": 0.0024811516283483746,
+      "actual_normalized_cost": 0.0017042041848494922
+    },
+    {
+      "bits": "000011000000100000000010000000000",
+      "predicted_normalized_cost": 0.0017158677328903277,
+      "predicted_std": 0.002038630157709143,
+      "actual_normalized_cost": 0.0016658485396196588
+    },
+    {
+      "bits": "000010000010101000000000000000001",
+      "predicted_normalized_cost": 0.0017163950440920034,
+      "predicted_std": 0.0028218892531614186,
+      "actual_normalized_cost": 0.001671810991328124
+    },
+    {
+      "bits": "000011000000000000000000000100000",
+      "predicted_normalized_cost": 0.0017099774204291651,
+      "predicted_std": 0.001825414664346863,
+      "actual_normalized_cost": 0.0017078601681322569
+    },
+    {
+      "bits": "010010000000000000000000000000010",
+      "predicted_normalized_cost": 0.002221308913451389,
+      "predicted_std": 0.0016787648033425129,
+      "actual_normalized_cost": 0.0022496181150509715
+    },
+    {
+      "bits": "000010000000000000000100000000000",
+      "predicted_normalized_cost": 0.0022482702627644874,
+      "predicted_std": 0.0004985095585910467,
+      "actual_normalized_cost": 0.002247056649730151
+    },
+    {
+      "bits": "000000000010000000000000000001000",
+      "predicted_normalized_cost": 0.0017184495499368568,
+      "predicted_std": 0.0005677203217046634,
+      "actual_normalized_cost": 0.0017153269065604568
+    },
+    {
+      "bits": "000010000000000001000000010000000",
+      "predicted_normalized_cost": 0.0022532662361361352,
+      "predicted_std": 0.000910966291279148,
+      "actual_normalized_cost": 0.0022494678940553525
+    },
+    {
+      "bits": "010000000010000000100000000000000",
+      "predicted_normalized_cost": 0.0017083393679080128,
+      "predicted_std": 0.0016220739610108476,
+      "actual_normalized_cost": 0.0017151298259384488
+    },
+    {
+      "bits": "000010000000000000000000000000010",
+      "predicted_normalized_cost": 0.0022515799931496563,
+      "predicted_std": 0.0004698208702801755,
+      "actual_normalized_cost": 0.0022496181150509715
+    },
+    {
+      "bits": "000010000010000000010000000001000",
+      "predicted_normalized_cost": 0.0017131567741526937,
+      "predicted_std": 0.001981494032716023,
+      "actual_normalized_cost": 0.0017134977758778446
+    },
+    {
+      "bits": "001000000010000000000000000000000",
+      "predicted_normalized_cost": 0.0017365254682327608,
+      "predicted_std": 0.0014727614246262519,
+      "actual_normalized_cost": 0.0017149224992432433
+    }
+  ],
+  "gp_kernel": "0.461**2 * Matern(length_scale=[100, 100, 100, 100, 0.0761, 0.05, 100, 8.05, 100, 100, 0.0998, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100], nu=1.5)",
+  "gp_fit_warnings": [
+    "The optimal value found for dimension 0 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 1 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 10 of parameter k2__length_scale is close to the specified lower bound 0.05. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 10 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 11 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 12 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 13 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 14 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 15 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 16 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 17 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 18 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 19 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 2 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 20 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 21 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 22 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 23 of parameter k2__length_scale is close to the specified lower bound 0.05. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 23 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 24 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 25 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 26 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 27 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 28 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 29 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 3 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 30 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 31 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 32 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 4 of parameter k2__length_scale is close to the specified lower bound 0.05. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 5 of parameter k2__length_scale is close to the specified lower bound 0.05. Decreasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 5 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 6 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 7 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 8 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value.",
+    "The optimal value found for dimension 9 of parameter k2__length_scale is close to the specified upper bound 100.0. Increasing the bound and calling fit again may find a better value."
+  ],
+  "online_surrogate_mae_normalized_cost": 0.022855503233086483,
+  "total_wall_seconds_before_cleanup": 1249.573591755
+}
