@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+# Virtual environments
+EOC/
+venv/
+.venv/
+env/
+# Large database dumps
+*.backup
+*.dump
+*.sql.gz
+# Experiment outputs (add results deliberately in results/)
+results_tpch_*/
+# Local data and secrets
+gadis_rewards.csv
+.env
+.DS_Store
+Thumbs.db

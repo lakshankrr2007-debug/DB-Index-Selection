@@ -1,0 +1,140 @@
+{
+  "description": "Fixed parameterized workload from user-uploaded templates; not a certified TPC-H benchmark",
+  "parameters": {
+    "1": [
+      "90"
+    ],
+    "2": [
+      "15",
+      "BRASS",
+      "EUROPE"
+    ],
+    "3": [
+      "BUILDING",
+      "1995-03-15"
+    ],
+    "4": [
+      "1993-07-01"
+    ],
+    "5": [
+      "ASIA",
+      "1994-01-01"
+    ],
+    "6": [
+      "1994-01-01",
+      "0.06",
+      "24"
+    ],
+    "7": [
+      "FRANCE",
+      "GERMANY"
+    ],
+    "8": [
+      "BRAZIL",
+      "AMERICA",
+      "ECONOMY ANODIZED STEEL"
+    ],
+    "9": [
+      "green"
+    ],
+    "10": [
+      "1993-10-01"
+    ],
+    "11": [
+      "GERMANY",
+      "0.0001"
+    ],
+    "12": [
+      "MAIL",
+      "SHIP",
+      "1994-01-01"
+    ],
+    "13": [
+      "special",
+      "requests"
+    ],
+    "14": [
+      "1995-09-01"
+    ],
+    "15": [
+      "1996-01-01"
+    ],
+    "16": [
+      "Brand#45",
+      "MEDIUM POLISHED",
+      "49",
+      "14",
+      "23",
+      "45",
+      "19",
+      "3",
+      "36",
+      "9"
+    ],
+    "17": [
+      "Brand#23",
+      "MED BOX"
+    ],
+    "18": [
+      "300"
+    ],
+    "19": [
+      "Brand#12",
+      "Brand#23",
+      "Brand#34",
+      "1",
+      "10",
+      "20"
+    ],
+    "20": [
+      "forest",
+      "1994-01-01",
+      "CANADA"
+    ],
+    "21": [
+      "SAUDI ARABIA"
+    ],
+    "22": [
+      "13",
+      "31",
+      "23",
+      "29",
+      "30",
+      "18",
+      "17"
+    ]
+  },
+  "source_sha256": {
+    "q1.sql": "ac20d7f22c38a4fa01af5152ac779ed857f8bd77c5218890061762487719f295",
+    "q2.sql": "a5ccd8f72f8a9ec8a501a58f908eea225ee2e47b69b364c16e4eff2253f4751f",
+    "q3.sql": "d0200ee5c92025af14d70a413844cafdab874dbcd05c065867f60248d836ceb5",
+    "q4.sql": "43002e7dbaf4db2434a2acd4c012e622491c9fd29c13ca38131dd74fcd0e32df",
+    "q5.sql": "0594af43519916cf4e0de6cc3e6f7c46a9d2e61cb6114c6defb44a51b87506c9",
+    "q6.sql": "92b56c1214bd387631409dd31d5576d2359f0bea99e928a675fabe1800162070",
+    "q7.sql": "520d6979c3ffbaadc2bfbd9457e7c8048e52d365fb8ec3ee3439137054c27f23",
+    "q8.sql": "f9332b68e1b1b6f7c4d95d00b023944fa662713b8d1158848d3769feca00e375",
+    "q9.sql": "5a154f5f60f2d72b3aaeaf2f629c42fa5b38215bb52bdcf48d6271c836ececa5",
+    "q10.sql": "49b46f871d7e24d8950eed601e4c4eaf3c8c961937fd66115a66624f43dcf063",
+    "q11.sql": "2b52cb1a71b71e8ef3dd910ba997901158b9de9ab8f071b3d516bb6540d78182",
+    "q12.sql": "3a4609f9227179a99a6785ae1ffe5de8505a17c77487d4fe68f15ac30de3131a",
+    "q13.sql": "9e93b4d1a4184bb82de56d7f7095ba6e8049b7bb639197f48c8152129a1c7c30",
+    "q14.sql": "12cef3b7c24afa6706fcfd7068b2aaf175fb1be69a024a8f8a37b218f6c826b7",
+    "q15.sql": "0a36419cf8f598ad3f4fc35b1f694c6612b1e648a0524a77d82b6e63b65d5f87",
+    "q16.sql": "f063000eebaceadb0a358312717644c0d3d0b54c14b7386ff3848db14c988710",
+    "q17.sql": "eee022717b178351b13cb5487044cc921c5994eed4093201b89f0e4ec7908e21",
+    "q18.sql": "939c5f85358b178fd9f27ab416f21b4eeea13bd9e614481e819a03931fc0c89c",
+    "q19.sql": "9c6145dc68a6affa5ad531a2e319ac1d8c319839ff6fe0e4f3ccea07b10703ad",
+    "q20.sql": "2715872b72d0c1c7e4ce43e664345120a2d91b55be2705ba79b21bfdeff7e787",
+    "q21.sql": "83ee5fa9bcbb2c7b64846ce10a3fd87a5552dfb023bf97ce73ea3105a473baa1",
+    "q22.sql": "b428eaa450afb7b803254da28782410c75c6e732d117819e92c1a6333d9a862e"
+  },
+  "transformations": [
+    "remove :x/:o directives",
+    "translate :n to LIMIT",
+    "substitute documented literals",
+    "normalize interval literals",
+    "Q15 create/drop view to CTE",
+    "fixeddecimal cast to numeric if present"
+  ],
+  "caution": "Not guaranteed to match the earlier screening/run query parameters. Reuse original executable queries to reproduce historical results."
+}

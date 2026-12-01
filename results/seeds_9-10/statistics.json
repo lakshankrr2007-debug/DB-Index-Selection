@@ -1,0 +1,119 @@
+{
+  "synthetic": false,
+  "methods": {
+    "bayesian_ga": {
+      "fitness": {
+        "n": 2,
+        "mean": 0.0052138949613265585,
+        "std": 3.1099761971669715e-05,
+        "min": 0.005191904108743104,
+        "max": 0.005235885813910014
+      },
+      "explain_cost": {
+        "n": 2,
+        "mean": 4195260.665,
+        "std": 3462.6099835893774,
+        "min": 4192812.23,
+        "max": 4197709.100000001
+      },
+      "index_size_mb": {
+        "n": 2,
+        "mean": 43.80078125,
+        "std": 0.8120679440189257,
+        "min": 43.2265625,
+        "max": 44.375
+      },
+      "index_count": {
+        "n": 2,
+        "mean": 2,
+        "std": 0.0,
+        "min": 2,
+        "max": 2
+      },
+      "search_seconds": {
+        "n": 2,
+        "mean": 1226.5816161179991,
+        "std": 48.168930559320756,
+        "min": 1192.5210386769995,
+        "max": 1260.6421935589988
+      },
+      "optimizer_calls": {
+        "n": 2,
+        "mean": 2640,
+        "std": 0.0,
+        "min": 2640,
+        "max": 2640
+      }
+    },
+    "pure_ga": {
+      "fitness": {
+        "n": 2,
+        "mean": 0.014127305954356996,
+        "std": 0.00336049555523398,
+        "min": 0.011751076759103796,
+        "max": 0.016503535149610195
+      },
+      "explain_cost": {
+        "n": 2,
+        "mean": 3620498.3,
+        "std": 686898.1926392539,
+        "min": 3134787.93,
+        "max": 4106208.67
+      },
+      "index_size_mb": {
+        "n": 2,
+        "mean": 203.83984375,
+        "std": 102.40342502230493,
+        "min": 131.4296875,
+        "max": 276.25
+      },
+      "index_count": {
+        "n": 2,
+        "mean": 6.5,
+        "std": 0.7071067811865476,
+        "min": 6,
+        "max": 7
+      },
+      "search_seconds": {
+        "n": 2,
+        "mean": 2441.0052068385003,
+        "std": 18.954506788931752,
+        "min": 2427.602346554,
+        "max": 2454.4080671230004
+      },
+      "optimizer_calls": {
+        "n": 2,
+        "mean": 2640,
+        "std": 0.0,
+        "min": 2640,
+        "max": 2640
+      }
+    }
+  },
+  "paired": {
+    "fitness": {
+      "difference": "bayesian_ga minus pure_ga; negative favors Bayesian",
+      "mean_difference": -0.008913410993030436,
+      "t_interval_95": [
+        -0.03882684537335078,
+        0.021000023387289908
+      ],
+      "bayesian_wins": 2,
+      "ties": 0,
+      "pure_ga_wins": 0,
+      "wilcoxon_two_sided_p": 0.5
+    },
+    "search_seconds": {
+      "difference": "bayesian_ga minus pure_ga; negative favors Bayesian",
+      "mean_difference": -1214.4235907205011,
+      "t_interval_95": [
+        -1476.90477429829,
+        -951.9424071427122
+      ],
+      "bayesian_wins": 2,
+      "ties": 0,
+      "pure_ga_wins": 0,
+      "wilcoxon_two_sided_p": 0.5
+    }
+  }
+}
